@@ -1,2 +1,0 @@
-# Estadistica
-Estadistica
